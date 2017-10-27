@@ -1,34 +1,34 @@
 # Short Name
 
-Name of the journey
+Create an Offline First Shopping List with Polymer and PouchDB
 
 # Short Description
 
-Short description of the journey
+Create an Offline First Progressive Web App to provide the convenience of a web app with the performance of a native app. Using an Offline First design, this Shopping List app lets you manage your lists offline and will sync them when you are online.
 
 # Offering Type
 
-Cognitive | Cloud | Emerging Tech
+Cognitive & Data Analytics
 
 # Introduction
 
-Two sentence introduction
+Shopping List is an Offline First demo Progressive Web App built using Polymer and PouchDB. The app is designed to work offline and will sync with Cloudant NoSQLDB when online.
 
 # Author
 
-By Author A and Author B
+By Bradley Holt and Mark Sturdevant
 
 # Code
 
-* link to code repo
+* https://github.com/IBM/shopping-list-polymer-pouchdb
 
 # Demo
 
-* link to demo video
+* https://ibm-watson-data-lab.github.io/shopping-list-polymer-pouchdb/
 
 # Video
 
-* link to youtube video
+* TODO
 
 # Overview
 
@@ -41,22 +41,26 @@ When the reader has completed this journey, they will understand how to:
 
 # Flow
 
-![](link to architecture.png)
+![](https://github.com/markstur/shopping-list-polymer-pouchdb/blob/cfbuild/doc/source/images/architecture.png)
 
-1. Step 1
-2. Step 2
+1. The user manages shopping lists using the Offline First web app.
+2. Polymer is used to make it a Progressive Web App with Web Components and Service Workers.
+3. The shopping lists are stored locally in PouchDB while offline.
+4. When online, PouchDB syncs with Cloudant.
 
 # Included components
-
-* [title](link): description
+* [Cloudant NoSQL DB](https://console.ng.bluemix.net/catalog/services/cloudant-nosql-db): A fully managed data layer designed for modern web and mobile applications that leverages a flexible JSON schema.
 
 # Featured technologies
-
-* [title](link): description
+* [Offline First](https://www.ibm.com/analytics/us/en/technology/offline-first/): In a data-first world, your web and native apps need to deliver excellent user experiences, including during network disruptions. The Offline First approach to application development puts performance first and recognizes that network downtime is a fact of life.
+* [Progressive Web Apps](https://developers.google.com/web/progressive-web-apps/): A Progressive Web App provides both the discoverability of a web app and the reliable, fast, and engaging user experience of a native mobile app. 
+* [Polymer](https://www.polymer-project.org/): Libraries, tools, and patterns for building Progressive Web Apps using web platform features such as Web Components, Service Workers, and HTTP/2.
+* [PouchDB](https://pouchdb.com/): An open source JavaScript database that syncs with anything that implements the CouchDB Replication Protocol.
+* [Databases](https://en.wikipedia.org/wiki/IBM_Information_Management_System#.22Full_Function.22_databases): Repository for storing and managing collections of data.
 
 # Blog
 
-blog
+TODO
 
 # Links
 
