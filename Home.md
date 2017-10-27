@@ -36,8 +36,8 @@ Two to three sentences about what the journey does and uses.
 
 When the reader has completed this journey, they will understand how to:
 
-* goal 1
-* goal 2
+* Implement an app database that runs in the browser with local data when offline, and syncs with a remote database when online.
+* Create an Offline First Progressive Web App.
 
 # Flow
 
@@ -64,4 +64,8 @@ TODO
 
 # Links
 
-* [title](link): description
+* [ibm-watson-data-lab/shopping-list](https://github.com/ibm-watson-data-lab/shopping-list): A series of Offline First shopping list demo apps, each built using a different stack
+* [PWA Stats](https://www.pwastats.com/): A community-driven list of stats and news related to Progressive Web Apps
+* [Web Components](https://www.webcomponents.org/): Open standard for components and widgets that are customizable, reusable, and encapsulated
+* [Polymer App Toolbox](https://www.polymer-project.org/2.0/toolbox/): Components, tools, and templates for building Progressive Web Apps with Polymer and Web Components
+* [Polymer App Toolbox - Starter Kit](https://github.com/PolymerElements/polymer-starter-kit): A starter kit for building Polymer apps
