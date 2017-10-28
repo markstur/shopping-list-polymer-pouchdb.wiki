@@ -32,7 +32,7 @@ By Bradley Holt and Mark Sturdevant
 
 # Overview
 
-Two to three sentences about what the journey does and uses.
+We created a series of Offline First demo apps, each built using a different stack. This one uses Polymer to create a Progressive Web App. By using a Service Worker and PouchDB, shopping list data is cached locally to allow the app to work while offline. When online, PouchDB syncs with Cloudant NoSQL DB or CouchDB to allow the shopping lists to be shared across devices.
 
 When the reader has completed this journey, they will understand how to:
 
