@@ -20,7 +20,7 @@ By Bradley Holt and Mark Sturdevant
 
 # Code
 
-* https://github.com/IBM/shopping-list-polymer-pouchdb
+* https://github.com/ibm-watson-data-lab/shopping-list-polymer-pouchdb
 
 # Demo
 
